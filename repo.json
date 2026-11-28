@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-area-sd",
+  "kind": "area_sd",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-area-sd/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-area-sd/",
+  "status": "ready"
+}
