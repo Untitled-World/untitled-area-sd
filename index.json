@@ -3,7 +3,7 @@
   "name": "untitled-area-sd",
   "kind": "area_sd",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T07:51:41.792769+00:00",
+  "updatedAt": "2026-12-08T04:06:32.972801+09:00",
   "bundleCount": 355,
   "fileCount": 420,
   "totalBytes": 49614192,
@@ -153,12 +153,13 @@
       "height": 512
     },
     {
-      "path": "bud_vbs/tree.png",
+      "path": "bud_vbs/tree-2.png",
       "bundleName": "area_sd/bud_vbs",
       "sha256": "3dd2dbb64a8bbdf4bce4946fdef2ca411b789272e64c8f09dff2f932437fbcc7",
       "size": 12896,
       "width": 142,
-      "height": 76
+      "height": 76,
+      "sourceName": "tree"
     },
     {
       "path": "bud_vbs/tex_common_02.png",
@@ -169,12 +170,13 @@
       "height": 512
     },
     {
-      "path": "bud_vbs/tree-2.png",
+      "path": "bud_vbs/tree.png",
       "bundleName": "area_sd/bud_vbs",
       "sha256": "a61fd96aa479ebb18a8e1ab4e66c273b891bce1a37bb524296be2865e0da9acb",
       "size": 13263,
       "width": 142,
-      "height": 76
+      "height": 76,
+      "sourceName": "tree-2"
     },
     {
       "path": "bud_vbs/tex_ui_common_03-2.png",
@@ -185,20 +187,22 @@
       "height": 512
     },
     {
-      "path": "bud_wnd/tree.png",
+      "path": "bud_wnd/tree-2.png",
       "bundleName": "area_sd/bud_wnd",
       "sha256": "c8c63f21a75398bbecd131b763379c72d601033a8fdaf2e9997442b66ec1ee8a",
       "size": 4563,
       "width": 90,
-      "height": 49
+      "height": 49,
+      "sourceName": "tree"
     },
     {
-      "path": "bud_wnd/tree-2.png",
+      "path": "bud_wnd/tree.png",
       "bundleName": "area_sd/bud_wnd",
       "sha256": "2734957e9926c125cedb6bf218feaee81777a08269faf1c1a64ee42aeea0c6e5",
       "size": 4579,
       "width": 90,
-      "height": 49
+      "height": 49,
+      "sourceName": "tree-2"
     },
     {
       "path": "bud_wnd/tex_common_02.png",
